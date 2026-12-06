@@ -1,0 +1,1 @@
+Place icons, logos, and other static assets here. Use only approved branding and licensed materials.

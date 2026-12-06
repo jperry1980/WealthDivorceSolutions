@@ -1,0 +1,860 @@
+/* =========================================================
+   WEALTH & DIVORCE SOLUTIONS
+   Shared site stylesheet
+   ========================================================= */
+
+/* 1. DESIGN TOKENS
+   --------------------------------------------------------- */
+:root {
+    --navy: #101d31;
+    --navy-deep: #091321;
+    --gold: #c6a56a;
+    --gold-light: #e3d0a6;
+    --ivory: #f6f3ed;
+    --white: #ffffff;
+    --ink: #202938;
+    --muted: #687383;
+    --line: rgba(16, 29, 49, 0.14);
+
+    --content-width: 1180px;
+    --section-space: clamp(4rem, 8vw, 7.5rem);
+}
+
+/* 2. RESET & GLOBAL ELEMENTS
+   --------------------------------------------------------- */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    color: var(--ink);
+    background: var(--ivory);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.65;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+}
+
+h1,
+h2,
+h3 {
+    margin-top: 0;
+    line-height: 1.15;
+}
+
+h1,
+h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 500;
+}
+
+h1 {
+    margin-bottom: 1.4rem;
+    font-size: clamp(2.7rem, 5.4vw, 5.3rem);
+    letter-spacing: -0.035em;
+}
+
+h2 {
+    margin-bottom: 1.2rem;
+    font-size: clamp(2rem, 3.8vw, 3.5rem);
+    letter-spacing: -0.025em;
+}
+
+h3 {
+    font-size: 1.3rem;
+}
+
+.eyebrow {
+    margin: 0 0 1rem;
+    color: var(--gold);
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+/* 3. SITE HEADER & NAVIGATION
+   --------------------------------------------------------- */
+.site-header {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 1.1rem clamp(1.25rem, 4vw, 4rem);
+    color: var(--white);
+    background: var(--navy-deep);
+}
+
+.site-brand {
+    display: grid;
+    gap: 0.1rem;
+    text-decoration: none;
+}
+
+.site-brand__name {
+    color: var(--gold-light);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.site-brand__tagline {
+    color: #d2d8e1;
+    font-size: 0.78rem;
+}
+
+.primary-navigation {
+    display: flex;
+    align-items: center;
+    gap: 1.35rem;
+}
+
+.primary-navigation a {
+    color: var(--white);
+    font-size: 0.9rem;
+    text-decoration: none;
+}
+
+.primary-navigation a:hover,
+.primary-navigation a:focus-visible {
+    color: var(--gold-light);
+}
+
+.primary-navigation .nav-cta {
+    padding: 0.65rem 1rem;
+    border: 1px solid var(--gold);
+}
+
+.menu-toggle {
+    display: none;
+}
+
+/* 4. FULL-WIDTH HOMEPAGE HERO
+   --------------------------------------------------------- */
+.hero.hero--fullwidth {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 560px;
+    height: clamp(560px, calc(100svh - 180px), 700px);
+    padding: clamp(2.75rem, 5vw, 4.5rem) 1.5rem;
+    overflow: hidden;
+    color: var(--white);
+    background: var(--navy-deep);
+    text-align: center;
+}
+
+/* The artwork fills the complete hero area. */
+.hero--fullwidth .hero__background {
+    position: absolute;
+    z-index: -2;
+    inset: 0;
+}
+
+.hero--fullwidth .hero__background img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+}
+
+/* Darken the image enough to keep text legible. */
+.hero--fullwidth .hero__overlay {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(5, 12, 25, 0.46) 0%,
+            rgba(5, 12, 25, 0.24) 45%,
+            rgba(5, 12, 25, 0.30) 100%
+        ),
+        linear-gradient(
+            0deg,
+            rgba(5, 12, 25, 0.46) 0%,
+            rgba(5, 12, 25, 0.08) 55%,
+            rgba(5, 12, 25, 0.24) 100%
+        );
+}
+
+.hero--fullwidth .hero__content {
+    position: relative;
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.hero--fullwidth .eyebrow {
+    margin-bottom: 1.1rem;
+    color: #e2c17e;
+    font-size: 0.8rem;
+    letter-spacing: 0.17em;
+    line-height: 1.6;
+}
+
+.hero--fullwidth h1 {
+    max-width: 1200px;
+    margin: 0 auto 1.1rem;
+    color: var(--white);
+    font-size: clamp(2.8rem, 4.5vw, 4.6rem);
+    font-weight: 700;
+    line-height: 1.06;
+    letter-spacing: -0.035em;
+    text-shadow: 0 3px 24px rgba(0, 0, 0, 0.55);
+}
+
+.hero--fullwidth h1 span {
+    display: block;
+    color: #f0d49a;
+}
+
+.hero--fullwidth .hero__lead {
+    max-width: 800px;
+    margin: 0 auto 0.65rem;
+    color: var(--white);
+    font-size: clamp(1.1rem, 1.6vw, 1.4rem);
+    line-height: 1.5;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.7);
+}
+
+.hero--fullwidth .hero__description {
+    max-width: 720px;
+    margin: 0 auto 1.35rem;
+    color: #f2f3f6;
+    font-size: 1rem;
+    line-height: 1.6;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.65);
+}
+
+.hero--fullwidth .hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 0.9rem;
+    margin-top: 1.25rem;
+}
+
+.hero--fullwidth .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 0.75rem 1.4rem;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    font-weight: 700;
+    text-decoration: none;
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.hero--fullwidth .button:hover {
+    transform: translateY(-2px);
+}
+
+.hero--fullwidth .button--primary {
+    color: var(--navy-deep);
+    background: #d2ad65;
+    border-color: #d2ad65;
+}
+
+.hero--fullwidth .button--primary:hover,
+.hero--fullwidth .button--primary:focus-visible {
+    background: #e5c786;
+    border-color: #e5c786;
+}
+
+.hero--fullwidth .button--secondary {
+    color: var(--white);
+    background: rgba(11, 20, 37, 0.45);
+    border-color: rgba(255, 255, 255, 0.8);
+}
+
+.hero--fullwidth .button--secondary:hover,
+.hero--fullwidth .button--secondary:focus-visible {
+    color: var(--navy-deep);
+    background: var(--white);
+}
+
+/* Keep fallback styles for any non-full-width hero used on other pages. */
+.hero:not(.hero--fullwidth) {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(300px, 0.95fr);
+    min-height: 620px;
+    color: var(--white);
+    background: var(--navy);
+}
+
+.hero:not(.hero--fullwidth) .hero__content {
+    align-self: center;
+    max-width: 760px;
+    padding: clamp(3rem, 7vw, 7rem) clamp(1.5rem, 6vw, 6rem);
+}
+
+.hero:not(.hero--fullwidth) .hero__lead {
+    max-width: 38rem;
+    color: var(--gold-light);
+    font-size: clamp(1.2rem, 2vw, 1.65rem);
+}
+
+.hero:not(.hero--fullwidth) .hero__content > p:not(.eyebrow):not(.hero__lead) {
+    max-width: 38rem;
+    color: #d8dee8;
+}
+
+.hero:not(.hero--fullwidth) .hero__visual {
+    display: grid;
+    min-height: 420px;
+    place-items: center;
+    padding: 2rem;
+    color: #f4e6c8;
+    background:
+        linear-gradient(145deg, rgba(9, 19, 33, 0.12), rgba(9, 19, 33, 0.88)),
+        linear-gradient(35deg, #29384a, #65717a 52%, #b28d61);
+    text-align: center;
+}
+
+.hero:not(.hero--fullwidth) .hero__visual span,
+.image-placeholder {
+    padding: 1rem 1.5rem;
+    border: 1px dashed rgba(255, 255, 255, 0.55);
+}
+
+/* 5. REUSABLE BUTTONS
+   --------------------------------------------------------- */
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 0.8rem 1.2rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.button--primary {
+    color: var(--navy-deep);
+    background: var(--gold);
+}
+
+.button--primary:hover,
+.button--primary:focus-visible {
+    background: var(--gold-light);
+}
+
+.button--secondary {
+    color: var(--white);
+    border: 1px solid rgba(255, 255, 255, 0.55);
+}
+
+.hero:not(.hero--fullwidth) .hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.9rem;
+    margin-top: 2rem;
+}
+
+/* 6. GENERAL PAGE SECTIONS
+   --------------------------------------------------------- */
+.section {
+    padding: var(--section-space) clamp(1.25rem, 6vw, 6rem);
+}
+
+.section > * {
+    max-width: var(--content-width);
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.intro {
+    background: var(--ivory);
+    text-align: center;
+}
+
+.intro h2,
+.intro p:not(.eyebrow) {
+    max-width: 850px;
+}
+
+.intro p:not(.eyebrow) {
+    color: var(--muted);
+    font-size: 1.08rem;
+}
+
+.paths {
+    color: var(--white);
+    background: var(--navy-deep);
+}
+
+.section-heading {
+    margin-bottom: 2.5rem;
+}
+
+.path-grid,
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.path-card {
+    min-height: 250px;
+    padding: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.path-card p {
+    max-width: 34rem;
+}
+
+.path-card--storm {
+    background: linear-gradient(135deg, #253449, #111b2a);
+    border: 1px solid #435064;
+}
+
+.path-card--rebirth {
+    color: var(--navy-deep);
+    background: linear-gradient(135deg, #f0e4ca, #c6a56a);
+}
+
+.path-card--rebirth p {
+    color: #273143;
+}
+
+.services {
+    background: var(--white);
+}
+
+.service-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-top: 2.5rem;
+}
+
+.service-grid article {
+    padding: 1.5rem;
+    border-top: 2px solid var(--gold);
+    background: var(--ivory);
+}
+
+.service-grid p {
+    color: var(--muted);
+}
+
+/* 7. ABOUT PREVIEW — MEET BLAIR
+   --------------------------------------------------------- */
+.about-preview {
+    display: grid;
+    grid-template-columns: minmax(280px, 0.85fr) minmax(0, 1.15fr);
+    align-items: center;
+    gap: clamp(2rem, 5vw, 5rem);
+    max-width: 1200px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.about-preview > div {
+    max-width: none;
+}
+
+.about-preview__image {
+    position: relative;
+    justify-self: center;
+    width: 100%;
+    max-width: 440px;
+}
+
+.about-preview__image::before {
+    position: absolute;
+    z-index: 0;
+    top: 16px;
+    right: -16px;
+    bottom: -16px;
+    left: 16px;
+    border: 2px solid var(--gold);
+    border-radius: 8px;
+    content: "";
+}
+
+.about-preview__image img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    border-radius: 8px;
+    object-fit: cover;
+    object-position: center top;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.18);
+}
+
+.about-preview__content {
+    max-width: 620px;
+}
+
+.about-preview__content h2 {
+    margin-bottom: 1.25rem;
+}
+
+.about-preview__lead {
+    font-size: clamp(1.15rem, 2vw, 1.4rem);
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+.about-preview__credentials {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin: 1.5rem 0;
+}
+
+.about-preview__credentials span {
+    display: inline-block;
+    padding: 0.5rem 0.85rem;
+    border: 1px solid var(--gold);
+    border-radius: 4px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+}
+
+.image-placeholder {
+    display: grid;
+    min-height: 320px;
+    place-items: center;
+    color: var(--muted);
+    background: #e8e4dc;
+    border-color: #b8b3a9;
+    text-align: center;
+}
+
+.text-link {
+    color: #775a29;
+    font-weight: 700;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+}
+
+/* 8. CLOSING CTA & FOOTER
+   --------------------------------------------------------- */
+.closing-cta {
+    color: var(--white);
+    background: var(--navy);
+    text-align: center;
+}
+
+.closing-cta h2,
+.closing-cta p:not(.eyebrow) {
+    max-width: 760px;
+}
+
+.closing-cta p:not(.eyebrow) {
+    color: #d8dee8;
+}
+
+.site-footer {
+    padding: 2rem clamp(1.25rem, 6vw, 6rem);
+    color: #d8dee8;
+    background: var(--navy-deep);
+    font-size: 0.85rem;
+}
+
+.site-footer p {
+    max-width: var(--content-width);
+    margin: 0.4rem auto;
+}
+
+.disclaimer {
+    color: #aeb8c6;
+    font-size: 0.75rem;
+}
+
+/* 9. RESPONSIVE LAYOUTS
+   --------------------------------------------------------- */
+@media (max-width: 900px) {
+    .site-header {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: inline-flex;
+        margin-left: auto;
+        padding: 0.5rem 0.75rem;
+        color: var(--white);
+        background: transparent;
+        border: 1px solid var(--gold);
+    }
+
+    .primary-navigation {
+        display: none;
+        flex-basis: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+        padding: 1rem 0;
+    }
+
+    .primary-navigation.is-open {
+        display: flex;
+    }
+
+    .hero:not(.hero--fullwidth) {
+        grid-template-columns: 1fr;
+    }
+
+    .hero:not(.hero--fullwidth) .hero__visual {
+        min-height: 280px;
+    }
+
+    .about-preview {
+        grid-template-columns: 1fr;
+    }
+
+    .about-preview__content {
+        max-width: none;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 760px) {
+    .hero.hero--fullwidth {
+        height: auto;
+        min-height: 650px;
+        padding: 4rem 1.25rem;
+    }
+
+    .hero--fullwidth .hero__background img {
+        object-position: center center;
+    }
+
+    .hero--fullwidth .hero__overlay {
+        background: rgba(5, 12, 25, 0.54);
+    }
+
+    .hero--fullwidth .eyebrow {
+        font-size: 0.72rem;
+        letter-spacing: 0.12em;
+        line-height: 1.8;
+    }
+
+    .hero--fullwidth h1 {
+        font-size: clamp(2.5rem, 8vw, 3.5rem);
+        line-height: 1.1;
+    }
+
+    .hero--fullwidth .hero__lead {
+        font-size: 1.15rem;
+    }
+
+    .hero--fullwidth .hero__description {
+        font-size: 0.98rem;
+    }
+
+    .hero--fullwidth .hero__actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero--fullwidth .button {
+        width: 100%;
+    }
+
+    .about-preview {
+        gap: 2.5rem;
+    }
+
+    .about-preview__image {
+        width: min(82%, 360px);
+        margin: 0 auto 0 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .path-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero:not(.hero--fullwidth) .hero__content {
+        padding-top: 3.5rem;
+        padding-bottom: 3.5rem;
+    }
+
+    .hero:not(.hero--fullwidth) .hero__actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .hero:not(.hero--fullwidth) .button {
+        width: 100%;
+    }
+}
+
+/* 10. ACCESSIBILITY
+   --------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* =========================================
+   INTERACTIVE PROFESSIONAL CREDENTIALS
+========================================= */
+
+.about-preview__credentials {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin: 1.5rem 0;
+}
+
+.credential-button {
+    padding: 0.6rem 1rem;
+    border: 1px solid var(--gold);
+    border-radius: 4px;
+    color: var(--navy-deep);
+    background: transparent;
+    font: inherit;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.credential-button:hover,
+.credential-button:focus-visible {
+    color: var(--white);
+    background: var(--navy);
+    outline-offset: 3px;
+}
+
+/* Popup backdrop */
+
+.credential-dialog {
+    width: min(92%, 540px);
+    max-width: 540px;
+    padding: 0;
+    border: 1px solid var(--gold);
+    border-radius: 8px;
+    color: var(--ink);
+    background: var(--ivory);
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+}
+
+.credential-dialog::backdrop {
+    background: rgba(5, 12, 25, 0.72);
+    backdrop-filter: blur(3px);
+}
+
+.credential-dialog[open] {
+    animation: credential-dialog-enter 0.2s ease-out;
+}
+
+.credential-dialog__content {
+    position: relative;
+    padding: clamp(1.75rem, 5vw, 2.75rem);
+}
+
+.credential-dialog__content .eyebrow {
+    margin-bottom: 0.75rem;
+}
+
+.credential-dialog__content h2 {
+    padding-right: 1rem;
+    color: var(--navy);
+    font-size: clamp(1.8rem, 4vw, 2.4rem);
+}
+
+.credential-dialog__content > p:not(.eyebrow) {
+    line-height: 1.75;
+}
+
+.credential-dialog__note {
+    margin-top: 1.5rem;
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+.credential-dialog__close {
+    position: absolute;
+    top: 0.8rem;
+    right: 0.9rem;
+    display: grid;
+    width: 40px;
+    height: 40px;
+    place-items: center;
+    border: 0;
+    border-radius: 50%;
+    color: var(--navy);
+    background: transparent;
+    font-size: 1.8rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.credential-dialog__close:hover,
+.credential-dialog__close:focus-visible {
+    background: rgba(16, 29, 49, 0.08);
+}
+
+.credential-dialog__done {
+    margin-top: 0.5rem;
+    border: 0;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+@keyframes credential-dialog-enter {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .credential-dialog[open] {
+        animation: none;
+    }
+}
+

@@ -1,0 +1,1 @@
+Place approved photographs and properly licensed imagery in this folder. Confirm permission before using Blair's portrait or any third-party image.
