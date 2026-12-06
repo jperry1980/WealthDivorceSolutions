@@ -71,3 +71,67 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 });
 
+// =========================================
+// BROTHERHOOD STORY POPUPS
+// =========================================
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const stories = [
+        {
+            button: '[data-story="snowboarding"]',
+            dialog: "#snowboarding-dialog"
+        },
+        {
+            button: '[data-story="sliced-back"]',
+            dialog: "#sliced-back-dialog"
+        },
+        {
+            button: '[data-story="glc-canyon-push"]',
+            dialog: "#glc-canyon-dialog"
+        },
+        {
+            button: '[data-story="new-york-pivot"]',
+            dialog: "#new-york-pivot-dialog"
+        },
+        {
+            button: '[data-story="tesla-model-s"]',
+            dialog: "#tesla-model-s-dialog"
+        },
+    ];
+
+    stories.forEach((story) => {
+
+        const openButton = document.querySelector(story.button);
+        const dialog = document.querySelector(story.dialog);
+
+        if (!openButton || !dialog) {
+            return;
+        }
+
+        const closeButtons = dialog.querySelectorAll(
+            ".story-dialog__close, .story-dialog__done"
+        );
+
+        // Open the selected story.
+        openButton.addEventListener("click", () => {
+            dialog.showModal();
+        });
+
+        // Close using the close buttons.
+        closeButtons.forEach((button) => {
+            button.addEventListener("click", () => {
+                dialog.close();
+            });
+        });
+
+        // Close when clicking the backdrop.
+        dialog.addEventListener("click", (event) => {
+            if (event.target === dialog) {
+                dialog.close();
+            }
+        });
+
+    });
+
+});
