@@ -3,15 +3,215 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Insights | Wealth &amp; Divorce Solutions</title>
+    <meta name="description" content="Practical conversations and resources about divorce, financial planning, wealth, and life's major financial transitions with Blair Perry and industry specialists.">
+    <title>Insights & Resources | Wealth & Divorce Solutions</title>
     <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/main.js" defer></script>
 </head>
 <body>
-    <main class="section">
-        <p class="eyebrow">INSIGHTS &amp; RESOURCES</p>
-        <h1>Questions worth exploring.</h1>
-        <p>This page will collect educational resources about divorce-related financial decisions and planning for life transitions. Content should be reviewed for accuracy and compliance before publication.</p>
-        <p><a href="../index.html">← Back to home</a></p>
+    <header class="site-header">
+        <a class="site-brand" href="../index.html" aria-label="Wealth and Divorce Solutions home">
+            <span class="site-brand__name">Wealth &amp; Divorce Solutions</span>
+            <span class="site-brand__tagline">Clarity in the chaos. Confidence in what's next.</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+            Menu
+        </button>
+        <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+            <a href="about.html">About Blair</a>
+            <a href="divorce-financial-planning.html">Divorce Planning</a>
+            <a href="wealth-management.html">Wealth Management</a>
+            <a href="insights.html" aria-current="page">Insights</a>
+            <a href="contact.html">Contact</a>
+            <a class="nav-cta" href="get-started.html">Get Started</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="resources-hero">
+            <div class="resources-hero__inner">
+                <p class="eyebrow">THE INSIGHTS LIBRARY</p>
+                <h1>Good Questions.<br><span style="color: var(--gold-light);">Clearer Decisions.</span></h1>
+                <p class="resources-hero__lead">Real conversations with Blair Perry and experienced professionals about the financial, legal, and personal questions that can surface during divorce and other major life transitions.</p>
+                <p class="resources-hero__note">Watch. Listen. Learn at your own pace.</p>
+            </div>
+        </section>
+
+        <section class="resource-featured" aria-labelledby="featured-title">
+            <div class="resource-featured__visual" aria-label="Featured conversation video placeholder">
+                <div>
+                    <span class="resource-featured__play" aria-hidden="true">▶</span>
+                    <p>Featured Conversation</p>
+                    <p style="font-weight:400;font-size:.9rem;margin-top:.5rem;">Your next video or podcast episode will appear here.</p>
+                </div>
+            </div>
+            <div class="resource-featured__content">
+                <p class="eyebrow">START HERE</p>
+                <h2 id="featured-title">Perspective from people who know the terrain.</h2>
+                <p>Divorce and financial change rarely come with a simple instruction manual. Blair sits down with specialists to unpack complex topics, explain the questions worth asking, and help you feel more prepared for the decisions ahead.</p>
+                <p>Conversations will cover practical considerations, common misconceptions, and ways to work effectively with the professionals on your team.</p>
+                <a class="button button--primary" href="#latest-resources">Explore the Library</a>
+            </div>
+        </section>
+
+        <section class="resources-library" id="latest-resources" aria-labelledby="library-title">
+            <div class="resources-library__inner">
+                <div class="resources-library__heading">
+                    <div>
+                        <p class="eyebrow">WATCH &amp; LISTEN</p>
+                        <h2 id="library-title">Explore the Library</h2>
+                        <p>Browse conversations by topic. New videos, interviews, and podcast episodes can be added as they are published.</p>
+                    </div>
+                </div>
+
+                <div class="resource-filters" role="group" aria-label="Filter resources by topic">
+                    <button class="resource-filter" type="button" data-filter="all" aria-pressed="true">All Resources</button>
+                    <button class="resource-filter" type="button" data-filter="divorce" aria-pressed="false">Divorce &amp; Family</button>
+                    <button class="resource-filter" type="button" data-filter="money" aria-pressed="false">Money &amp; Planning</button>
+                    <button class="resource-filter" type="button" data-filter="wellbeing" aria-pressed="false">Life &amp; Wellbeing</button>
+                    <button class="resource-filter" type="button" data-filter="experts" aria-pressed="false">Expert Conversations</button>
+                </div>
+
+                <!-- CONTENT EDITING NOTE:
+                     Duplicate a .resource-card for each new episode.
+                     Replace its title, summary, category, and link with the real episode details.
+                     For YouTube/Vimeo, link to the published episode or replace the card art
+                     with a responsive embedded player when an episode is ready. -->
+
+                <div class="resource-grid" id="resource-grid">
+                    <article class="resource-card" data-category="divorce experts">
+                        <div class="resource-card__art"><span>Divorce &amp; Family</span></div>
+                        <div class="resource-card__body">
+                            <p class="resource-card__type">Expert Conversation · Coming Soon</p>
+                            <h3>Understanding the Financial Side of Divorce</h3>
+                            <p>Which financial questions deserve attention early, and how can preparation help you make more informed decisions?</p>
+                            <p class="resource-card__meta">Guest specialist · Video / Podcast</p>
+                        </div>
+                    </article>
+
+                    <article class="resource-card" data-category="money experts">
+                        <div class="resource-card__art"><span>Money &amp; Planning</span></div>
+                        <div class="resource-card__body">
+                            <p class="resource-card__type">Expert Conversation · Coming Soon</p>
+                            <h3>What Should You Know About Your Financial Picture?</h3>
+                            <p>A practical look at organizing financial information, understanding assets and obligations, and identifying the right questions to ask.</p>
+                            <p class="resource-card__meta">Guest specialist · Video / Podcast</p>
+                        </div>
+                    </article>
+
+                    <article class="resource-card" data-category="divorce experts">
+                        <div class="resource-card__art"><span>Divorce &amp; Family</span></div>
+                        <div class="resource-card__body">
+                            <p class="resource-card__type">Expert Conversation · Coming Soon</p>
+                            <h3>Working with Your Divorce Professional Team</h3>
+                            <p>How financial, legal, tax, and other professionals may contribute different perspectives during a major transition.</p>
+                            <p class="resource-card__meta">Guest specialist · Video / Podcast</p>
+                        </div>
+                    </article>
+
+                    <article class="resource-card" data-category="money">
+                        <div class="resource-card__art"><span>Wealth &amp; Planning</span></div>
+                        <div class="resource-card__body">
+                            <p class="resource-card__type">Planning Basics · Coming Soon</p>
+                            <h3>Building a Financial Plan for Your Next Chapter</h3>
+                            <p>Questions to consider when priorities, household expenses, income, or long-term goals change.</p>
+                            <p class="resource-card__meta">Educational video · Coming soon</p>
+                        </div>
+                    </article>
+
+                    <article class="resource-card" data-category="wellbeing">
+                        <div class="resource-card__art"><span>Life &amp; Wellbeing</span></div>
+                        <div class="resource-card__body">
+                            <p class="resource-card__type">Life Transition · Coming Soon</p>
+                            <h3>Making Decisions When Everything Feels Uncertain</h3>
+                            <p>Ways to slow the process down, identify immediate priorities, and prepare for conversations that matter.</p>
+                            <p class="resource-card__meta">Expert conversation · Coming soon</p>
+                        </div>
+                    </article>
+
+                    <article class="resource-card" data-category="money experts">
+                        <div class="resource-card__art"><span>Ask the Specialist</span></div>
+                        <div class="resource-card__body">
+                            <p class="resource-card__type">Ask the Specialist · Coming Soon</p>
+                            <h3>Questions People Often Forget to Ask</h3>
+                            <p>Industry guests share the questions they wish more people would ask before making important financial decisions.</p>
+                            <p class="resource-card__meta">Interview series · Coming soon</p>
+                        </div>
+                    </article>
+                </div>
+
+                <p class="resources-disclaimer">These resources are intended for general educational purposes and are not a substitute for individualized legal, tax, investment, or other professional advice.</p>
+            </div>
+        </section>
+
+        <section class="resources-topics" aria-labelledby="topics-title">
+            <div class="resources-topics__inner">
+                <p class="eyebrow">A WIDER CONVERSATION</p>
+                <h2 id="topics-title">The issues are connected. Your resources should be, too.</h2>
+                <div class="resources-topics__grid">
+                    <article class="resources-topic">
+                        <h3>Divorce &amp; Family Matters</h3>
+                        <p>Financial preparation, family transitions, and conversations to have with your legal team.</p>
+                    </article>
+                    <article class="resources-topic">
+                        <h3>Money, Assets &amp; Taxes</h3>
+                        <p>Understanding financial choices, planning considerations, and when to bring in a specialist.</p>
+                    </article>
+                    <article class="resources-topic">
+                        <h3>Retirement &amp; the Future</h3>
+                        <p>Rebuilding a plan around changing circumstances, new priorities, and long-term goals.</p>
+                    </article>
+                    <article class="resources-topic">
+                        <h3>Business &amp; Complex Finances</h3>
+                        <p>Questions for people whose financial lives include business ownership or complicated assets.</p>
+                    </article>
+                    <article class="resources-topic">
+                        <h3>Life After a Major Change</h3>
+                        <p>Practical perspectives on creating stability and moving forward with greater confidence.</p>
+                    </article>
+                    <article class="resources-topic">
+                        <h3>Ask an Expert</h3>
+                        <p>Specialists answer common questions and explain what people may want to discuss with their own advisors.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section closing-cta">
+            <p class="eyebrow">YOUR NEXT STEP</p>
+            <h2>Information can help you see the way forward.</h2>
+            <p>When you're ready to talk through your own circumstances, start with a conversation about what's important to you.</p>
+            <a class="button button--primary" href="get-started.html">Start a Conversation</a>
+        </section>
     </main>
+
+    <footer class="site-footer">
+        <p><strong>Wealth &amp; Divorce Solutions</strong> · Blair Perry, CFP®, CDFA®, APMA™</p>
+        <p>Clarity in the chaos. Confidence in what's next.</p>
+        <p class="disclaimer">Educational content is general in nature and should not be considered individualized financial, investment, legal, or tax advice.</p>
+    </footer>
+
+    <script>
+        // Simple client-side category filtering. No external libraries required.
+        document.addEventListener("DOMContentLoaded", function () {
+            const buttons = document.querySelectorAll(".resource-filter");
+            const cards = document.querySelectorAll(".resource-card");
+
+            buttons.forEach(function (button) {
+                button.addEventListener("click", function () {
+                    const selected = button.dataset.filter;
+
+                    buttons.forEach(function (item) {
+                        item.setAttribute("aria-pressed", String(item === button));
+                    });
+
+                    cards.forEach(function (card) {
+                        const categories = (card.dataset.category || "").split(/\s+/);
+                        card.hidden = selected !== "all" && !categories.includes(selected);
+                    });
+                });
+            });
+        });
+    </script>
 </body>
 </html>
