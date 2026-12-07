@@ -88,7 +88,7 @@ document.addEventListener("DOMContentLoaded", () => {
         },
         {
             button: '[data-story="glc-canyon-push"]',
-            dialog: "#glc-canyon-dialog"
+            dialog: "#glc-canyon-push-dialog"
         },
         {
             button: '[data-story="new-york-pivot"]',
@@ -97,7 +97,7 @@ document.addEventListener("DOMContentLoaded", () => {
         {
             button: '[data-story="tesla-model-s"]',
             dialog: "#tesla-model-s-dialog"
-        },
+        }
     ];
 
     stories.forEach((story) => {
