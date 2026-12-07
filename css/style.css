@@ -1624,3 +1624,44 @@ h3 {
         transform: none;
     }
 }
+
+/* LinkedIn profile button — scoped so other cards and story styles are unaffected. */
+a.social-link.button.button--secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.65rem;
+    padding: 0.9rem 1.25rem;
+    color: #ffffff;
+    background-color: #14283e;
+    border: 1px solid #c5a059;
+    border-radius: 5px;
+    font-weight: 700;
+    line-height: 1.35;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(16, 29, 49, 0.10);
+    transition: background-color 0.2s ease, color 0.2s ease,
+                border-color 0.2s ease, transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+a.social-link.button.button--secondary:hover,
+a.social-link.button.button--secondary:focus-visible {
+    color: #14283e;
+    background-color: #f0e4c8;
+    border-color: #c5a059;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(16, 29, 49, 0.16);
+}
+
+a.social-link.button.button--secondary:focus-visible {
+    outline: 3px solid #c5a059;
+    outline-offset: 3px;
+}
+
+a.social-link .social-link__icon {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+}
